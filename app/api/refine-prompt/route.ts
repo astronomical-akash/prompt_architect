@@ -24,7 +24,7 @@ export async function POST(req: NextRequest) {
       "${focusArea}"
       
       Task:
-      Write a single, comprehensive prompt that the user can paste into NotebookLM.
+      Write a single, comprehensive prompt in english that the user can paste into NotebookLM.
       
       The prompt should:
       1. Tell NotebookLM to focus ONLY on the concept: "${focusArea}".
