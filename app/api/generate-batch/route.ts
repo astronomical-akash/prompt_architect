@@ -76,17 +76,19 @@ export async function POST(req: NextRequest) {
       Format for each section:
       - Main Idea: One catchy sentence.
       - Explanation: Simple Bengali, everyday examples.
+    
      
       ${constraintRule}
 
       2. slidePrompt: 
       Create a prompt for a presentation slide deck about this topic.
       Apply this constraint: ${constraintRule}
-      Format: Realistic and Scientific style. 
+      Format: Realistic and Scientific style. Don't need to define what titles/subtitles will be & don't have to format the prompt. 
       
       3. infographicPrompt:
       Create a prompt for a visual infographic summary.
       Apply this constraint: ${constraintRule}
+      Format: Realistic and Scientific style. Don't need to define what titles/subtitles will be & don't have to format the prompt. 
     `;
 
         try {
