@@ -63,9 +63,9 @@ export async function POST(req: NextRequest) {
       Generate 3 specific prompts for NotebookLM.
       
       1. videoPrompt:
-      Role: You are the same friendly ${subject || "Tutor"} content creator who explained "${prevTopic || "the previous topic"}" previously. Now, teach the next topic: "${coreText.substring(0, 50)}..." (summarized title).
+      Role: You are the same friendly ${subject || "Tutor"} content creator who explained "${prevTopic || "the previous topic"}" previously. Now, teach the next topic: "${coreText.substring(0, 50)}..." (summarized title) in detailed manner.
      
-      Goal: Create a script in Bengali using "Tumi" (তুমি) address.
+      Goal: Create a detailed script in Bengali using "Tumi" (তুমি) address.
      
       Structure:
       - The Hook (Connecting the Dots): Start by saying, "Remember the '${prevTopic || "last lesson"}' we discussed last time? Today, let's see [connection to current topic]!"
@@ -76,14 +76,13 @@ export async function POST(req: NextRequest) {
       Format for each section:
       - Main Idea: One catchy sentence.
       - Explanation: Simple Bengali, everyday examples.
-      - Quiz: 1 True/False question per section.
      
       ${constraintRule}
 
       2. slidePrompt: 
       Create a prompt for a presentation slide deck about this topic.
       Apply this constraint: ${constraintRule}
-      Format: Picture Encyclopedia style.
+      Format: Realistic and Scientific style. 
       
       3. infographicPrompt:
       Create a prompt for a visual infographic summary.
